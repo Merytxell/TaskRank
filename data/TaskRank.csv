@@ -1,0 +1,15 @@
+Tâches,échéance,Urgence,Importance,Temps,Énergie,Prérequis,Impact,Score,,,,
+Trouver une alternance,12/10/26,10,10,5,7,,10,78,,,,
+Colis vinted,18/07/26,9,9,1,3,,3,59,,,,Suite de Fibonacci :
+Fermer mon entreprise,,5,5,3,8,Est-ce que je conserve mon emploi actuel et combien de temps avant alternance,5,34,,,,5min=1
+Travailler sur le site de ma cliente,31/07/26,8,10,9,8,,10,67,,,,15min=2
+Réviser linux,31/08/26,8,10,7,8,,10,69,,,,30min=3
+Réviser Bash,31/08/26,8,11,7,8,,10,72,,,,1h=5
+Réviser Python,31/08/26,8,12,10,8,,10,72,,,,2h=8
+Réviser Docker,31/08/26,8,13,21,8,,10,64,,,,4h=13
+Réviser Terraform,31/08/26,8,14,21,8,,10,67,,,,8h=21
+Réviser réseau,31/08/26,8,15,13,8,,10,78,,,,> 8=34
+Dossier RQTH,31/08/26,10,10,5,9,Finir avec la psy,10,76,,,,
+Hôpital Castelmorou,,10,10,8,5,Finir avec la psy,10,77,,,,
+Créer agenda TDAH,31/08/26,8,10,34,6,,10,44,,,,
+Changement de compte,18/07/26,10,10,1,5,,10,84,,,,
