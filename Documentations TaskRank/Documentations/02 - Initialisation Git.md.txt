@@ -1,0 +1,25 @@
+# Initialisation Git
+
+## Objectif
+Versionner le projet TaskRank.
+
+## Commandes
+
+git init
+
+git add .
+
+git commit -m "Initial commit"
+
+git remote add origin ...
+
+git push -u origin main
+
+## Difficultés
+
+- Oubli de configurer user.name et user.email.
+- Création d'un dépôt GitHub avec un README, ce qui a créé un historique différent.
+
+## Solution
+
+Créer un dépôt GitHub vide avant le premier push.

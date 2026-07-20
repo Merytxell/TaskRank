@@ -1,0 +1,53 @@
+**Choix Ubuntu Server 24.04 LTS.**
+
+
+
+J'ai choisi Ubuntu Server 24.04 LTS afin de disposer d'un environnement proche de ceux utilisés en entreprise.
+
+Les versions LTS (Long Term Support) bénéficient d'un support étendu, d'une meilleure stabilité et sont largement déployées sur les serveurs de production.
+
+Ce choix me permet également de suivre plus facilement la documentation officielle et les tutoriels, qui prennent très souvent les versions LTS comme référence.
+
+Enfin, la version Server ne comporte pas d'interface graphique par défaut. Elle est administrée principalement depuis le terminal, ce qui correspond aux pratiques courantes du métier d'administrateur systèmes.
+
+
+
+**Informations sur l'image ISO**
+
+* Distribution : Ubuntu Server
+* Version : 24.04 LTS
+* Architecture : amd64 (architecture 64 bits compatible avec les processeurs Intel et AMD)s
+* Type de fichier : image ISO bootable
+
+
+
+**Configuration de la machine virtuelle**
+
+| Paramètre | Valeur         | Justification                                                                        |
+
+| --------- | -------------- | ------------------------------------------------------------------------------------ |
+
+| Nom       | `srv-linux-02` | Convention de nommage réaliste pour identifier un serveur Linux.                     |
+
+| RAM       | 4096 Mo        | Suffisant pour Ubuntu Server, Python, Git et Docker tout en restant léger.           |
+
+| CPU       | 2 vCPU         | Configuration adaptée à un environnement de test.                                    |
+
+| Disque    | 20 Go          | Espace suffisant pour le système et les outils du projet.                            |
+
+| Réseau    | NAT            | Permet d'accéder à Internet sans configuration réseau complexe.                      |
+
+| Chipset   | PIIX3          | Configuration standard compatible avec Ubuntu.                                       |
+
+| TPM       | Aucun          | Non nécessaire pour ce laboratoire.                                                  |
+
+| UEFI      | Désactivé      | Le mode BIOS simplifie l'installation pour ce premier environnement d'apprentissage. |
+
+
+**Architecture**
+
+Le schéma d'architecture globale du laboratoire est disponible dans :
+
+Architecture /01 - Architecture globale.png
+
+
